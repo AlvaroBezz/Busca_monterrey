@@ -546,7 +546,7 @@ def pagina():
     ui.timer(0.3, al_cargar_mapa, once=True)
 
 
-if _name_ in {"_main", "mp_main_"}:
+if __name__ in {"__main__", "__mp_main__"}:
     en_servidor = "PORT" in os.environ
     ui.run(
         title="Metrorrey · Ruta óptima",
