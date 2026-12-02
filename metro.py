@@ -261,7 +261,7 @@ def haversine_km(lat1, lon1, lat2, lon2):
     p2 = math.radians(lat2)
     dp = p2 - p1
     dl = math.radians(lon2 - lon1)
-    a = math.sin(dp / 2) * 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) * 2
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
     return 2 * 6371 * math.asin(math.sqrt(a))
 
 
@@ -479,7 +479,7 @@ def calcular_ruta_llegando_a(origen, destino, hora_llegada, **opciones):
     return r
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     # Pequeña comprobación por consola (A* vs Dijkstra para la memoria)
     v_prueba = {
         "origen": "talleres",
