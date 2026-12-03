@@ -9,8 +9,7 @@ esa carpeta y ejecuta las dos últimas líneas de abajo. Con git:
 
 ```bash
 git clone https://github.com/AlvaroBezz/Busca_monterrey.git
-cd Busca_monterrey
-pip install -r requirements.txt
+pip install nicegui networkx
 python main.py
 ```
 
